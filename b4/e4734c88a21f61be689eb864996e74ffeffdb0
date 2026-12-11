@@ -1,0 +1,30 @@
+.github/workflows/build-release.yaml
+  s_d100856ffcc2c3::t_dcdfc26feb46f7 96-97
+  s_d100856ffcc2c3::t_b5e993b2a62b8a 166-167
+  s_d100856ffcc2c3::t_f4d89b4e02387a 6-13,15,28-34,37,46-48,50,59-95,98-112,115-117,124-127,136,142,154-165,168-176,197,222-224,239-240,244,247,266,274,308,310-312,322
+.github/actions/release-tag-checks/action.yaml
+  s_d100856ffcc2c3::t_82039c0f56f22f 18-21,27-32,50-51
+MAINTENANCE.md
+  s_d100856ffcc2c3::t_b01ef807e52ce4 112-113,124-126
+  s_d100856ffcc2c3::t_c9355d8796e1a6 29-41,53-70,73-106
+.github/workflows/prepare-patch-release.yaml
+  s_d100856ffcc2c3::t_9a5bf922c3d187 1-146
+.github/workflows/maintained-lines-ci.yaml
+  s_d100856ffcc2c3::t_328d2942e7c2a9 1-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b4e4734c88a21f61be689eb864996e74ffeffdb0",
+  "prompts": {},
+  "sessions": {
+    "s_d100856ffcc2c3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "38823714-a273-433f-bc16-7e9fd95a56c9",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Jan Kadlec <jan.kadlec@gooddata.com>"
+    }
+  }
+}
